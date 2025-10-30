@@ -8,6 +8,8 @@
 
 /* Begin PBXBuildFile section */
 		03B4F7AB2EB2F343005EE53E /* IOSApp4 Watch App.app in Embed Watch Content */ = {isa = PBXBuildFile; fileRef = 03B4F7AA2EB2F343005EE53E /* IOSApp4 Watch App.app */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		03B4F7E22EB2F39B005EE53E /* FirebaseCore in Frameworks */ = {isa = PBXBuildFile; productRef = 03B4F7E12EB2F39B005EE53E /* FirebaseCore */; };
+		03B4F7E42EB2F39B005EE53E /* FirebaseDatabase in Frameworks */ = {isa = PBXBuildFile; productRef = 03B4F7E32EB2F39B005EE53E /* FirebaseDatabase */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -109,6 +111,8 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				03B4F7E42EB2F39B005EE53E /* FirebaseDatabase in Frameworks */,
+				03B4F7E22EB2F39B005EE53E /* FirebaseCore in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -198,6 +202,8 @@
 			);
 			name = IOSApp4;
 			packageProductDependencies = (
+				03B4F7E12EB2F39B005EE53E /* FirebaseCore */,
+				03B4F7E32EB2F39B005EE53E /* FirebaseDatabase */,
 			);
 			productName = IOSApp4;
 			productReference = 03B4F7872EB2F342005EE53E /* IOSApp4.app */;
@@ -360,6 +366,9 @@
 			);
 			mainGroup = 03B4F77E2EB2F342005EE53E;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				03B4F7E02EB2F39B005EE53E /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 03B4F7882EB2F342005EE53E /* Products */;
 			projectDirPath = "";
@@ -945,6 +954,30 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		03B4F7E02EB2F39B005EE53E /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/firebase/firebase-ios-sdk";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 12.5.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		03B4F7E12EB2F39B005EE53E /* FirebaseCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 03B4F7E02EB2F39B005EE53E /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseCore;
+		};
+		03B4F7E32EB2F39B005EE53E /* FirebaseDatabase */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 03B4F7E02EB2F39B005EE53E /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseDatabase;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 03B4F77F2EB2F342005EE53E /* Project object */;
 }
